@@ -1,1 +1,1 @@
-Welcome to the insma wiki!
+git init
